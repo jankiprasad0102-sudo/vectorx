@@ -1,0 +1,2836 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#071426">
+    <meta name="description" content="Explore VECTORX ANTIVIRUS proposed plans and product features in development.">
+    <title>VECTORX ANTIVIRUS | Advanced Digital Protection. Simplified.</title>
+    <style>
+        :root {
+            --navy: #071426;
+            --midnight: #0b1f3a;
+            --blue: #1769ff;
+            --cyan: #21c8e8;
+            --ink: #12243c;
+            --muted: #607189;
+            --line: #e1e9f1;
+            --paper: #f3f7fb;
+            --white: #fff;
+            --green: #78e2bd;
+            --serif: Georgia, "Times New Roman", serif;
+            --sans: "Avenir Next", Avenir, "Segoe UI", sans-serif;
+            --display: "Trebuchet MS", "Segoe UI", sans-serif
+        }
+
+        * {
+            box-sizing: border-box
+        }
+
+        html {
+            min-width: 320px;
+            scroll-behavior: smooth
+        }
+
+        body {
+            margin: 0;
+            color: var(--ink);
+            background: #fff;
+            font-family: var(--sans)
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none
+        }
+
+        button,
+        input,
+        textarea,
+        select {
+            font: inherit
+        }
+
+        button,
+        a,
+        input,
+        textarea,
+        select,
+        summary {
+            -webkit-tap-highlight-color: transparent
+        }
+
+        a:focus-visible,
+        button:focus-visible,
+        input:focus-visible,
+        textarea:focus-visible,
+        select:focus-visible,
+        summary:focus-visible {
+            outline: 3px solid rgba(33, 200, 232, .75);
+            outline-offset: 3px
+        }
+
+        ::selection {
+            background: rgba(33, 200, 232, .3);
+            color: var(--navy)
+        }
+
+        .shell {
+            width: min(1160px, calc(100% - 56px));
+            margin-inline: auto
+        }
+
+        .top-note {
+            padding: 9px 16px;
+            color: #c5d6e8;
+            background: #06111f;
+            text-align: center;
+            font-size: 10px;
+            letter-spacing: .35px
+        }
+
+        .top-note strong {
+            color: #8ce6f3
+        }
+
+        .header {
+            position: sticky;
+            top: 0;
+            z-index: 20;
+            height: 76px;
+            background: rgba(255, 255, 255, .96);
+            border-bottom: 1px solid rgba(7, 20, 38, .08);
+            backdrop-filter: blur(14px)
+        }
+
+        .header-inner {
+            width: min(1280px, calc(100% - 56px));
+            height: 100%;
+            margin: auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between
+        }
+
+        .brand {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            color: var(--navy);
+            flex: none
+        }
+
+        .brand-mark {
+            width: 37px;
+            height: 40px;
+            color: var(--blue)
+        }
+
+        .brand-copy {
+            display: grid;
+            gap: 4px;
+            line-height: 1
+        }
+
+        .brand-copy b {
+            font-family: var(--display);
+            font-size: 15px;
+            letter-spacing: 1.2px
+        }
+
+        .brand-copy small {
+            color: #137d9d;
+            font-size: 8px;
+            font-weight: 800;
+            letter-spacing: 2.4px
+        }
+
+        .nav {
+            display: flex;
+            align-items: center;
+            gap: 29px
+        }
+
+        .nav a {
+            position: relative;
+            padding: 10px 0;
+            color: #46566a;
+            font-size: 12px;
+            font-weight: 650
+        }
+
+        .nav a:hover,
+        .nav a.active {
+            color: var(--navy)
+        }
+
+        .nav a.active:not(.button)::after {
+            position: absolute;
+            right: 0;
+            bottom: 2px;
+            left: 0;
+            height: 2px;
+            content: "";
+            background: var(--blue)
+        }
+
+        .menu-button {
+            display: none;
+            width: 42px;
+            height: 42px;
+            color: var(--navy);
+            background: #fff;
+            border: 1px solid var(--line);
+            border-radius: 4px;
+            font-size: 20px;
+            cursor: pointer
+        }
+
+        .button {
+            min-height: 47px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 0 18px;
+            color: #fff;
+            background: var(--navy);
+            border: 1px solid transparent;
+            border-radius: 4px;
+            font-size: 12px;
+            font-weight: 750;
+            cursor: pointer;
+            transition: transform .18s ease, box-shadow .18s ease, background .18s ease
+        }
+
+        .button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 9px 22px rgba(7, 20, 38, .15)
+        }
+
+        .button:disabled {
+            opacity: .6;
+            cursor: wait;
+            transform: none
+        }
+
+        .button-cyan {
+            color: #061829;
+            background: var(--cyan)
+        }
+
+        .button-cyan:hover {
+            background: #75e3f2
+        }
+
+        .button-outline {
+            color: var(--navy);
+            background: transparent;
+            border-color: #b9c8d8
+        }
+
+        .button-outline:hover {
+            background: #eff6ff;
+            border-color: var(--blue)
+        }
+
+        .button-glass {
+            color: #fff;
+            background: rgba(255, 255, 255, .04);
+            border-color: rgba(255, 255, 255, .28)
+        }
+
+        .button-glass:hover {
+            background: rgba(255, 255, 255, .12)
+        }
+
+        .text-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            color: var(--blue);
+            font-size: 12px;
+            font-weight: 750
+        }
+
+        .text-link:hover {
+            text-decoration: underline;
+            text-underline-offset: 4px
+        }
+
+        .eyebrow {
+            display: flex;
+            align-items: center;
+            gap: 9px;
+            color: var(--blue);
+            font-size: 9px;
+            font-weight: 800;
+            letter-spacing: 1.5px;
+            line-height: 1.5;
+            text-transform: uppercase
+        }
+
+        .eyebrow.light {
+            color: #a7edf4
+        }
+
+        .eyebrow:before {
+            width: 7px;
+            height: 7px;
+            flex: none;
+            content: "";
+            background: var(--cyan);
+            border-radius: 50%;
+            box-shadow: 0 0 0 4px rgba(33, 200, 232, .13)
+        }
+
+        .hero {
+            position: relative;
+            overflow: hidden;
+            min-height: 630px;
+            display: flex;
+            flex-direction: column;
+            color: #fff;
+            background: radial-gradient(ellipse at 75% 46%, rgba(23, 105, 255, .23), transparent 34%), radial-gradient(ellipse at 82% 100%, rgba(33, 200, 232, .12), transparent 28%), linear-gradient(116deg, #061321, #0b1f3a 59%, #0a2b50)
+        }
+
+        .hero:before {
+            position: absolute;
+            inset: 0;
+            content: "";
+            opacity: .22;
+            background-image: linear-gradient(rgba(99, 150, 203, .13) 1px, transparent 1px), linear-gradient(90deg, rgba(99, 150, 203, .13) 1px, transparent 1px);
+            background-size: 55px 55px;
+            mask-image: linear-gradient(90deg, transparent, #000 63%, transparent)
+        }
+
+        .hero:after {
+            position: absolute;
+            top: -150px;
+            right: 10%;
+            width: 410px;
+            height: 410px;
+            content: "";
+            border: 1px solid rgba(126, 198, 242, .12);
+            border-radius: 50%;
+            box-shadow: 0 0 0 38px rgba(126, 198, 242, .025), 0 0 0 78px rgba(126, 198, 242, .02)
+        }
+
+        .hero-inner {
+            position: relative;
+            z-index: 1;
+            flex: 1;
+            display: grid;
+            grid-template-columns: .91fr 1.09fr;
+            align-items: center;
+            gap: 26px;
+            padding-block: 42px
+        }
+
+        .hero-copy {
+            animation: rise .65s ease both
+        }
+
+        .hero h1,
+        .page-intro h1 {
+            margin: 21px 0 17px;
+            font-family: var(--display);
+            font-size: clamp(43px, 5.1vw, 67px);
+            font-weight: 650;
+            line-height: 1.05;
+            letter-spacing: 0
+        }
+
+        .hero h1 span {
+            color: var(--cyan)
+        }
+
+        .hero-copy>p {
+            max-width: 480px;
+            margin: 0;
+            color: #bdcddd;
+            font-size: 14px;
+            line-height: 1.85
+        }
+
+        .hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 11px;
+            margin-top: 27px
+        }
+
+        .hero-disclaimer {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-top: 20px;
+            color: #a6b6c8;
+            font-size: 10px
+        }
+
+        .amber-dot {
+            width: 7px;
+            height: 7px;
+            display: inline-block;
+            flex: none;
+            background: #d8aa59;
+            border-radius: 50%
+        }
+
+        .hero-rail {
+            position: relative;
+            z-index: 1;
+            display: flex;
+            justify-content: space-between;
+            padding-block: 14px;
+            color: #90a4ba;
+            border-top: 1px solid rgba(200, 221, 245, .16);
+            font-size: 8px;
+            font-weight: 750;
+            letter-spacing: 1.25px
+        }
+
+        .hero-art {
+            position: relative;
+            min-height: 445px;
+            display: grid;
+            place-items: center;
+            animation: rise .8s .08s ease both
+        }
+
+        .hero-orbit {
+            position: absolute;
+            width: 420px;
+            height: 420px;
+            border: 1px solid rgba(126, 198, 242, .14);
+            border-radius: 50%
+        }
+
+        .hero-orbit.orbit-small {
+            width: 336px;
+            height: 336px;
+            border-style: dashed;
+            border-color: rgba(126, 198, 242, .19)
+        }
+
+        .hero-orbit:after {
+            position: absolute;
+            top: 13%;
+            right: 10%;
+            width: 8px;
+            height: 8px;
+            content: "";
+            background: var(--cyan);
+            border-radius: 50%;
+            box-shadow: 0 0 0 6px rgba(33, 200, 232, .13)
+        }
+
+        .device {
+            position: relative;
+            z-index: 2;
+            width: min(470px, 100%);
+            overflow: hidden;
+            color: var(--ink);
+            background: rgba(255, 255, 255, .97);
+            border: 1px solid rgba(255, 255, 255, .8);
+            border-radius: 9px;
+            box-shadow: 0 30px 90px rgba(0, 7, 24, .46);
+            transform: perspective(1000px) rotateY(-5deg) rotateX(1deg)
+        }
+
+        .device-top {
+            height: 47px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 15px;
+            border-bottom: 1px solid #e8edf3
+        }
+
+        .device-brand {
+            display: flex;
+            align-items: center;
+            gap: 7px;
+            color: #123055;
+            font-family: var(--display);
+            font-size: 9px;
+            font-weight: 800;
+            letter-spacing: .9px
+        }
+
+        .device-brand span {
+            color: var(--blue);
+            font-size: 15px
+        }
+
+        .window-dots {
+            display: flex;
+            gap: 4px
+        }
+
+        .window-dots i {
+            width: 5px;
+            height: 5px;
+            background: #c7d2df;
+            border-radius: 50%
+        }
+
+        .device-body {
+            min-height: 285px;
+            display: grid;
+            grid-template-columns: 48px 1fr
+        }
+
+        .device-rail {
+            display: grid;
+            align-content: start;
+            justify-items: center;
+            gap: 13px;
+            padding-top: 17px;
+            color: #8292a5;
+            border-right: 1px solid #edf1f5
+        }
+
+        .device-rail span {
+            width: 27px;
+            height: 27px;
+            display: grid;
+            place-items: center;
+            border-radius: 5px;
+            font-size: 13px
+        }
+
+        .device-rail span:first-child {
+            color: var(--blue);
+            background: #edf4ff
+        }
+
+        .device-main {
+            padding: 19px
+        }
+
+        .device-title {
+            display: flex;
+            align-items: center;
+            justify-content: space-between
+        }
+
+        .device-title span {
+            display: block;
+            color: #8090a1;
+            font-size: 7px;
+            font-weight: 800;
+            letter-spacing: 1.1px
+        }
+
+        .device-title b {
+            display: block;
+            margin-top: 4px;
+            font-family: var(--display);
+            font-size: 15px
+        }
+
+        .concept-label {
+            padding: 5px 7px;
+            color: #8b6422;
+            background: #fff3dc;
+            border-radius: 3px;
+            font-size: 7px;
+            font-weight: 800;
+            letter-spacing: .4px
+        }
+
+        .status-panel {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-top: 16px;
+            padding: 12px;
+            border: 1px solid #e5edf5;
+            border-radius: 5px
+        }
+
+        .shield-emblem {
+            width: 46px;
+            height: 46px;
+            display: grid;
+            place-items: center;
+            color: #11769b;
+            background: linear-gradient(145deg, #e1f8fb, #edf5ff);
+            border: 2px solid #b8e9f0;
+            border-radius: 50%;
+            font-size: 21px
+        }
+
+        .status-panel b,
+        .status-panel small {
+            display: block
+        }
+
+        .status-panel b {
+            font-size: 10px
+        }
+
+        .status-panel small {
+            margin-top: 4px;
+            color: #758398;
+            font-size: 8px
+        }
+
+        .status-panel .status-copy {
+            flex: 1
+        }
+
+        .status-panel>span:last-child {
+            color: #8393a6;
+            font-size: 16px
+        }
+
+        .device-metrics {
+            display: grid;
+            grid-template-columns: 1.05fr .95fr;
+            gap: 10px;
+            margin-top: 11px
+        }
+
+        .metric {
+            min-height: 72px;
+            padding: 10px;
+            background: #f4f7fb;
+            border-radius: 4px
+        }
+
+        .metric small,
+        .metric b {
+            display: block
+        }
+
+        .metric small {
+            color: #7d8999;
+            font-size: 7px
+        }
+
+        .metric b {
+            margin-top: 5px;
+            color: #183251;
+            font-size: 9px
+        }
+
+        .metric-muted {
+            display: block;
+            margin-top: 4px;
+            color: #8290a1;
+            font-size: 7px
+        }
+
+        .metric-track {
+            height: 4px;
+            margin-top: 8px;
+            background: #dce5ef;
+            border-radius: 4px
+        }
+
+        .metric-track i {
+            display: block;
+            width: 34%;
+            height: 100%;
+            background: #dfa849;
+            border-radius: inherit
+        }
+
+        .device-foot {
+            display: flex;
+            justify-content: space-between;
+            gap: 8px;
+            margin-top: 12px;
+            color: #697b91;
+            font-size: 8px
+        }
+
+        .float-card {
+            position: absolute;
+            z-index: 3;
+            display: flex;
+            align-items: center;
+            gap: 9px;
+            padding: 10px 12px;
+            color: var(--ink);
+            background: #fff;
+            border: 1px solid rgba(255, 255, 255, .8);
+            border-radius: 5px;
+            box-shadow: 0 12px 27px rgba(0, 9, 29, .2)
+        }
+
+        .float-card>span:first-child {
+            width: 26px;
+            height: 26px;
+            display: grid;
+            place-items: center;
+            color: #147d95;
+            background: #e8f9fa;
+            border-radius: 50%;
+            font-size: 13px
+        }
+
+        .float-card b,
+        .float-card small {
+            display: block
+        }
+
+        .float-card b {
+            font-size: 8px
+        }
+
+        .float-card small {
+            margin-top: 3px;
+            color: #758398;
+            font-size: 7px
+        }
+
+        .float-one {
+            top: 53px;
+            right: -5px
+        }
+
+        .float-two {
+            bottom: 42px;
+            left: -3px
+        }
+
+        .art-caption {
+            position: absolute;
+            right: 0;
+            bottom: 0;
+            color: #8da0b7;
+            font-size: 8px
+        }
+
+        .section {
+            padding-block: 84px
+        }
+
+        .intro-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            align-items: center;
+            gap: 70px
+        }
+
+        .section h2,
+        .contact-banner h2,
+        .about-panel h2 {
+            margin: 15px 0 0;
+            font-family: var(--display);
+            font-size: 37px;
+            font-weight: 650;
+            line-height: 1.16
+        }
+
+        .intro-copy p {
+            margin: 0 0 19px;
+            color: var(--muted);
+            font-size: 13px;
+            line-height: 1.9
+        }
+
+        .soft {
+            background: var(--paper)
+        }
+
+        .section-head {
+            display: flex;
+            align-items: end;
+            justify-content: space-between;
+            gap: 38px
+        }
+
+        .section-head>p {
+            max-width: 390px;
+            margin: 0 0 3px;
+            color: var(--muted);
+            font-size: 11px;
+            line-height: 1.8
+        }
+
+        .highlight-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            margin-top: 40px;
+            border-block: 1px solid #dfe7ef
+        }
+
+        .highlight {
+            position: relative;
+            min-height: 235px;
+            padding: 24px 25px 22px 0
+        }
+
+        .highlight+.highlight {
+            padding-left: 25px;
+            border-left: 1px solid #dfe7ef
+        }
+
+        .highlight-number {
+            position: absolute;
+            top: 24px;
+            right: 20px;
+            color: #9eacbd;
+            font-size: 9px;
+            font-weight: 800
+        }
+
+        .highlight-symbol {
+            width: 42px;
+            height: 42px;
+            display: grid;
+            place-items: center;
+            color: var(--blue);
+            background: white;
+            border: 1px solid #dfe9f3;
+            border-radius: 7px;
+            font-size: 20px
+        }
+
+        .highlight h3 {
+            margin: 16px 0 7px;
+            font-family: var(--display);
+            font-size: 16px
+        }
+
+        .highlight p {
+            min-height: 49px;
+            max-width: 285px;
+            margin: 0 0 13px;
+            color: var(--muted);
+            font-size: 10px;
+            line-height: 1.8
+        }
+
+        .trust-band {
+            position: relative;
+            overflow: hidden;
+            display: grid;
+            grid-template-columns: 1fr .85fr;
+            align-items: center;
+            gap: 42px;
+            padding: 42px 50px;
+            color: #fff;
+            background: linear-gradient(112deg, #0b203b, #104674);
+            border-radius: 6px
+        }
+
+        .trust-band:after {
+            position: absolute;
+            right: 34%;
+            bottom: -120px;
+            content: "X";
+            color: rgba(255, 255, 255, .045);
+            font-family: var(--display);
+            font-size: 330px;
+            font-weight: 700;
+            line-height: 1
+        }
+
+        .trust-band>* {
+            position: relative;
+            z-index: 1
+        }
+
+        .trust-band h2 {
+            margin: 14px 0 0;
+            font-family: var(--display);
+            font-size: 33px;
+            line-height: 1.15
+        }
+
+        .trust-band p {
+            max-width: 460px;
+            margin: 12px 0 0;
+            color: #c0cede;
+            font-size: 11px;
+            line-height: 1.8
+        }
+
+        .trust-actions {
+            display: grid;
+            justify-items: start;
+            gap: 12px
+        }
+
+        .trust-actions b {
+            font-family: var(--display);
+            font-size: 31px
+        }
+
+        .trust-actions small {
+            color: #becada;
+            font-size: 9px
+        }
+
+        .trust-actions>span {
+            color: #b4c5d8;
+            font-size: 9px
+        }
+
+        .dark-section {
+            color: #fff;
+            background: var(--navy)
+        }
+
+        .why-grid {
+            display: grid;
+            grid-template-columns: .8fr 1.2fr;
+            align-items: center;
+            gap: 75px
+        }
+
+        .why-grid>div:first-child>p {
+            max-width: 365px;
+            margin: 16px 0 20px;
+            color: #b9c6d6;
+            font-size: 11px;
+            line-height: 1.85
+        }
+
+        .why-list {
+            border-top: 1px solid rgba(255, 255, 255, .15)
+        }
+
+        .why-row {
+            min-height: 78px;
+            display: grid;
+            grid-template-columns: 34px 1fr 20px;
+            align-items: center;
+            gap: 12px;
+            border-bottom: 1px solid rgba(255, 255, 255, .15)
+        }
+
+        .why-row>span {
+            color: #8ca0b8;
+            font-size: 9px;
+            font-weight: 750
+        }
+
+        .why-row p {
+            display: grid;
+            gap: 5px;
+            margin: 0
+        }
+
+        .why-row b {
+            font-size: 10px
+        }
+
+        .why-row small {
+            color: #a9b8c9;
+            font-size: 9px;
+            line-height: 1.55
+        }
+
+        .why-row .tick {
+            color: var(--cyan)
+        }
+
+        .home-faq {
+            display: grid;
+            grid-template-columns: .75fr 1.25fr;
+            gap: 60px
+        }
+
+        .home-faq h2 {
+            font-size: 29px
+        }
+
+        .faq-list {
+            border-top: 1px solid var(--line)
+        }
+
+        .faq-item {
+            border-bottom: 1px solid var(--line)
+        }
+
+        .faq-item summary {
+            min-height: 56px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+            font-size: 11px;
+            font-weight: 700;
+            cursor: pointer;
+            list-style: none
+        }
+
+        .faq-item summary::-webkit-details-marker {
+            display: none
+        }
+
+        .faq-item summary:after {
+            width: 24px;
+            height: 24px;
+            flex: none;
+            display: grid;
+            place-items: center;
+            content: "+";
+            color: #61758d;
+            background: #f1f5f9;
+            border-radius: 50%;
+            font-size: 16px;
+            font-weight: 400
+        }
+
+        .faq-item[open] summary:after {
+            content: "−";
+            color: var(--blue)
+        }
+
+        .faq-item>p {
+            max-width: 700px;
+            margin: 0 35px 16px 0;
+            color: var(--muted);
+            font-size: 10px;
+            line-height: 1.8
+        }
+
+        .contact-banner {
+            overflow: hidden;
+            color: #fff;
+            background: linear-gradient(110deg, #0b1f3a, #104579)
+        }
+
+        .contact-banner-inner {
+            position: relative;
+            min-height: 208px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 24px;
+            padding-block: 35px
+        }
+
+        .contact-banner h2 {
+            margin-top: 10px;
+            font-size: 29px
+        }
+
+        .contact-banner p {
+            margin: 8px 0 0;
+            color: #bdcddd;
+            font-size: 10px
+        }
+
+        .contact-banner .button {
+            position: relative;
+            z-index: 1
+        }
+
+        .banner-x {
+            position: absolute;
+            right: 23%;
+            bottom: -75px;
+            color: rgba(255, 255, 255, .05);
+            font-family: var(--display);
+            font-size: 245px
+        }
+
+        .page-intro {
+            position: relative;
+            overflow: hidden;
+            min-height: 305px;
+            display: flex;
+            align-items: center;
+            background: linear-gradient(110deg, #f1f6fb, #fff 60%, #eaf6fa);
+            border-bottom: 1px solid #e6edf4
+        }
+
+        .page-intro:after {
+            position: absolute;
+            top: -165px;
+            right: -55px;
+            width: 460px;
+            height: 460px;
+            content: "";
+            border: 1px solid rgba(23, 105, 255, .08);
+            border-radius: 50%;
+            box-shadow: 0 0 0 42px rgba(23, 105, 255, .025), 0 0 0 84px rgba(23, 105, 255, .02)
+        }
+
+        .page-intro-inner {
+            position: relative;
+            z-index: 1;
+            padding-block: 48px
+        }
+
+        .page-intro h1 {
+            margin: 16px 0 12px;
+            color: var(--navy);
+            font-size: clamp(38px, 4.7vw, 54px)
+        }
+
+        .page-intro p {
+            max-width: 650px;
+            margin: 0;
+            color: var(--muted);
+            font-size: 11px;
+            line-height: 1.8
+        }
+
+        .intro-watermark {
+            position: absolute;
+            top: 50%;
+            right: max(calc((100vw - 1060px)/2), 8%);
+            color: rgba(23, 105, 255, .045);
+            font-family: var(--display);
+            font-size: 250px;
+            transform: translateY(-50%)
+        }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 13px
+        }
+
+        .feature-card {
+            min-height: 345px;
+            display: flex;
+            flex-direction: column;
+            padding: 17px;
+            background: #fff;
+            border: 1px solid var(--line);
+            border-radius: 5px;
+            box-shadow: 0 4px 15px rgba(12, 36, 67, .03);
+            transition: transform .2s, box-shadow .2s
+        }
+
+        .feature-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 14px 30px rgba(12, 36, 67, .09)
+        }
+
+        .feature-card-head {
+            display: flex;
+            align-items: center;
+            justify-content: space-between
+        }
+
+        .feature-icon {
+            width: 34px;
+            height: 34px;
+            display: grid;
+            place-items: center;
+            color: var(--blue);
+            background: #edf4ff;
+            border-radius: 5px;
+            font-size: 16px
+        }
+
+        .feature-group {
+            color: #77889c;
+            font-size: 7px;
+            font-weight: 800;
+            letter-spacing: .8px;
+            text-transform: uppercase
+        }
+
+        .feature-card h3 {
+            margin: 13px 0 6px;
+            font-family: var(--display);
+            font-size: 14px
+        }
+
+        .feature-card>p {
+            margin: 0;
+            color: var(--muted);
+            font-size: 9px;
+            line-height: 1.65
+        }
+
+        .feature-art {
+            height: 76px;
+            margin: 10px -5px 8px;
+            overflow: hidden;
+            background: linear-gradient(115deg, #eef5fb, #f9fbff);
+            border: 1px solid #e4ecf4;
+            border-radius: 4px
+        }
+
+        .feature-art svg {
+            width: 100%;
+            height: 100%;
+            display: block
+        }
+
+        .art-grid {
+            fill: none;
+            stroke: #dce7f3;
+            stroke-width: .7
+        }
+
+        .art-ring {
+            fill: rgba(255, 255, 255, .55);
+            stroke: #b7cde8;
+            stroke-width: 1.2
+        }
+
+        .art-ring-light {
+            fill: #f5fbff;
+            stroke: #b7dfea;
+            stroke-width: 1
+        }
+
+        .art-shield {
+            fill: white;
+            stroke: #1769ff;
+            stroke-width: 1.5
+        }
+
+        .art-x {
+            fill: none;
+            stroke: #21aeca;
+            stroke-width: 2;
+            stroke-linecap: round
+        }
+
+        .art-node {
+            fill: white;
+            stroke: #21aeca;
+            stroke-width: 1.5
+        }
+
+        .art-node-fill {
+            fill: #f8fcff;
+            stroke: #1769ff;
+            stroke-width: 1.3
+        }
+
+        .art-line {
+            fill: none;
+            stroke: #9db1c8;
+            stroke-width: 1.3;
+            stroke-linecap: round
+        }
+
+        .art-scan {
+            fill: none;
+            stroke: #1769ff;
+            stroke-width: 2;
+            stroke-linecap: round
+        }
+
+        .art-beam {
+            fill: none;
+            stroke: #21c8e8;
+            stroke-width: 2;
+            stroke-linecap: round
+        }
+
+        .art-clock {
+            fill: none;
+            stroke: #173d68;
+            stroke-width: 2.2;
+            stroke-linecap: round;
+            stroke-linejoin: round
+        }
+
+        .art-window,
+        .art-ticket {
+            fill: rgba(255, 255, 255, .82);
+            stroke: #b9c9dc;
+            stroke-width: 1.2
+        }
+
+        .art-chip {
+            fill: #eaf3ff;
+            stroke: #d5e5f8;
+            stroke-width: .8
+        }
+
+        .art-chat {
+            fill: none;
+            stroke: #21aeca;
+            stroke-width: 1.3;
+            stroke-linecap: round
+        }
+
+        .art-connection {
+            fill: none;
+            stroke: #9bb9d8;
+            stroke-width: 1.4;
+            stroke-dasharray: 3 3
+        }
+
+        .art-dashed {
+            stroke-dasharray: 2 3
+        }
+
+        .art-star {
+            fill: #dff7fb;
+            stroke: #21aeca;
+            stroke-width: 1.1;
+            stroke-linejoin: round
+        }
+
+        .art-caption {
+            fill: #71829a;
+            font-family: Arial, sans-serif;
+            font-size: 5.5px;
+            font-weight: 700;
+            letter-spacing: .8px
+        }
+
+        .feature-art-2,
+        .feature-art-6 {
+            background: linear-gradient(115deg, #edf7fb, #f7fbff)
+        }
+
+        .feature-art-3,
+        .feature-art-5 {
+            background: linear-gradient(115deg, #f2f5ff, #f9fbff)
+        }
+
+        .feature-art-4,
+        .feature-art-7 {
+            background: linear-gradient(115deg, #eff9f9, #f8fcff)
+        }
+
+        .feature-benefit {
+            margin-top: auto;
+            padding-top: 10px
+        }
+
+        .feature-benefit>span {
+            color: #8593a3;
+            font-size: 7px;
+            font-weight: 800;
+            letter-spacing: .8px
+        }
+
+        .feature-benefit p {
+            margin: 4px 0 9px;
+            color: #44566d;
+            font-size: 8px;
+            line-height: 1.5
+        }
+
+        .feature-status {
+            display: flex;
+            align-items: center;
+            gap: 7px;
+            padding-top: 9px;
+            color: #7c6a48;
+            border-top: 1px solid #edf0f3;
+            font-size: 8px
+        }
+
+        .feature-status .amber-dot {
+            width: 6px;
+            height: 6px
+        }
+
+        .plan-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px
+        }
+
+        .plan-card {
+            position: relative;
+            min-height: 425px;
+            display: flex;
+            flex-direction: column;
+            padding: 23px 21px 20px;
+            background: #fff;
+            border: 1px solid #dfe7ef;
+            border-radius: 5px;
+            box-shadow: 0 8px 26px rgba(13, 36, 65, .04)
+        }
+
+        .plan-card.featured {
+            border: 1.5px solid var(--blue);
+            box-shadow: 0 13px 34px rgba(23, 105, 255, .11)
+        }
+
+        .plan-label {
+            position: absolute;
+            top: -1px;
+            right: -1px;
+            padding: 7px 9px;
+            color: #fff;
+            background: var(--blue);
+            border-radius: 0 4px 0 4px;
+            font-size: 7px;
+            font-weight: 800;
+            letter-spacing: .7px
+        }
+
+        .plan-number {
+            color: #8a98a9;
+            font-size: 8px;
+            font-weight: 800;
+            letter-spacing: 1px
+        }
+
+        .plan-card h2 {
+            margin: 11px 0 3px;
+            font-family: var(--display);
+            font-size: 23px
+        }
+
+        .plan-summary {
+            margin: 0;
+            color: var(--muted);
+            font-size: 9px
+        }
+
+        .plan-price {
+            display: flex;
+            align-items: baseline;
+            margin-top: 20px;
+            color: var(--navy);
+            font-family: var(--display);
+            font-size: 35px
+        }
+
+        .plan-price .dollar {
+            align-self: flex-start;
+            margin: 5px 3px 0 0;
+            font-family: var(--sans);
+            font-size: 14px
+        }
+
+        .plan-price small {
+            margin-left: 5px;
+            color: #738197;
+            font-family: var(--sans);
+            font-size: 9px
+        }
+
+        .plan-state {
+            display: flex;
+            align-items: center;
+            gap: 7px;
+            margin: 7px 0 0;
+            color: #806639;
+            font-size: 8px
+        }
+
+        .plan-divider {
+            height: 1px;
+            margin: 18px 0 14px;
+            background: var(--line)
+        }
+
+        .plan-scope {
+            color: #8391a1;
+            font-size: 7px;
+            font-weight: 800;
+            letter-spacing: 1px
+        }
+
+        .plan-features {
+            display: grid;
+            gap: 11px;
+            margin: 13px 0 20px;
+            padding: 0;
+            list-style: none
+        }
+
+        .plan-features li {
+            display: flex;
+            align-items: center;
+            gap: 7px;
+            color: #344861;
+            font-size: 9px
+        }
+
+        .plan-features .check {
+            color: var(--blue)
+        }
+
+        .plan-features small {
+            margin-left: auto;
+            color: #9a773c;
+            font-size: 7px
+        }
+
+        .plan-button {
+            width: 100%;
+            min-height: 41px;
+            margin-top: auto;
+            font-size: 9px
+        }
+
+        .terms-panel {
+            margin-top: 24px;
+            padding: 20px;
+            background: var(--paper);
+            border: 1px solid #e4eaf1;
+            border-radius: 5px
+        }
+
+        .terms-panel h3 {
+            margin: 0;
+            font-family: var(--display);
+            font-size: 14px
+        }
+
+        .terms-panel>p {
+            margin: 5px 0 0;
+            color: var(--muted);
+            font-size: 9px
+        }
+
+        .terms-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 12px;
+            margin-top: 15px;
+            padding-block: 14px;
+            border-block: 1px solid #dfe6ee
+        }
+
+        .terms-grid div {
+            display: grid;
+            gap: 5px
+        }
+
+        .terms-grid span {
+            color: #77869a;
+            font-size: 8px
+        }
+
+        .terms-grid b {
+            font-size: 9px;
+            line-height: 1.45
+        }
+
+        .guarantee-note {
+            margin: 11px 0 0;
+            color: #53647a;
+            font-size: 9px;
+            line-height: 1.7
+        }
+
+        .about-lead {
+            display: grid;
+            grid-template-columns: 190px 1fr;
+            align-items: center;
+            gap: 42px;
+            padding-bottom: 35px;
+            border-bottom: 1px solid var(--line)
+        }
+
+        .about-stamp {
+            min-height: 130px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            padding: 15px;
+            background: var(--paper);
+            border: 1px solid #e4eaf1;
+            border-radius: 5px
+        }
+
+        .about-stamp>span {
+            color: #6f8198;
+            font-size: 8px;
+            font-weight: 800;
+            letter-spacing: 1.3px
+        }
+
+        .about-lead>p {
+            max-width: 700px;
+            margin: 0;
+            color: #53647a;
+            font-family: var(--display);
+            font-size: 18px;
+            line-height: 1.6
+        }
+
+        .about-row {
+            display: grid;
+            grid-template-columns: 35px 1fr 20px;
+            gap: 14px;
+            padding: 22px 0;
+            border-bottom: 1px solid var(--line)
+        }
+
+        .about-row>span {
+            color: var(--blue);
+            font-size: 9px;
+            font-weight: 800
+        }
+
+        .about-row h2 {
+            margin: 0 0 6px;
+            font-family: var(--display);
+            font-size: 15px
+        }
+
+        .about-row p {
+            max-width: 780px;
+            margin: 0;
+            color: var(--muted);
+            font-size: 10px;
+            line-height: 1.75
+        }
+
+        .business-panel {
+            display: grid;
+            grid-template-columns: .7fr 1.3fr;
+            gap: 40px;
+            margin-top: 38px;
+            padding: 25px;
+            background: var(--paper);
+            border: 1px solid #e5ebf2;
+            border-radius: 5px
+        }
+
+        .business-panel h2 {
+            margin: 10px 0 0;
+            font-size: 24px
+        }
+
+        .business-list {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px 18px
+        }
+
+        .business-list div {
+            min-width: 0
+        }
+
+        .business-list small,
+        .business-list b {
+            display: block
+        }
+
+        .business-list small {
+            margin-bottom: 5px;
+            color: #7f8da0;
+            font-size: 8px;
+            text-transform: capitalize
+        }
+
+        .business-list b {
+            overflow-wrap: anywhere;
+            font-size: 9px;
+            font-weight: 650
+        }
+
+        .contact-layout {
+            display: grid;
+            grid-template-columns: .72fr 1.28fr;
+            align-items: start;
+            gap: 52px
+        }
+
+        .contact-card {
+            padding: 24px;
+            color: #fff;
+            background: linear-gradient(150deg, #071426, #102c4a);
+            border-radius: 5px
+        }
+
+        .contact-icon {
+            width: 39px;
+            height: 39px;
+            display: grid;
+            place-items: center;
+            color: var(--cyan);
+            background: rgba(33, 200, 232, .12);
+            border: 1px solid rgba(33, 200, 232, .23);
+            border-radius: 5px;
+            font-size: 18px
+        }
+
+        .contact-card h2 {
+            margin: 18px 0 0;
+            font-family: var(--display);
+            font-size: 25px;
+            line-height: 1.18
+        }
+
+        .contact-card>p {
+            margin: 10px 0 0;
+            color: #b6c4d5;
+            font-size: 10px;
+            line-height: 1.75
+        }
+
+        .contact-rule {
+            height: 1px;
+            margin: 19px 0 14px;
+            background: rgba(255, 255, 255, .16)
+        }
+
+        .contact-detail {
+            display: grid;
+            gap: 5px;
+            margin-bottom: 13px
+        }
+
+        .contact-detail span {
+            color: #8ea1b8;
+            font-size: 7px;
+            font-weight: 800;
+            letter-spacing: 1px
+        }
+
+        .contact-detail b {
+            overflow-wrap: anywhere;
+            color: #e8eef5;
+            font-size: 9px;
+            font-weight: 500
+        }
+
+        .contact-card-note {
+            margin-top: 14px;
+            padding-top: 12px;
+            color: #aab9ca;
+            border-top: 1px solid rgba(255, 255, 255, .15);
+            font-size: 8px;
+            line-height: 1.6
+        }
+
+        .form-head {
+            display: grid;
+            gap: 6px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid var(--line)
+        }
+
+        .form-head span {
+            color: var(--blue);
+            font-size: 8px;
+            font-weight: 800;
+            letter-spacing: 1.1px
+        }
+
+        .form-head strong {
+            font-family: var(--display);
+            font-size: 19px
+        }
+
+        .form-head small {
+            color: #77869a;
+            font-size: 9px
+        }
+
+        .required {
+            color: #b54d43;
+            font-style: normal
+        }
+
+        .selected-plan {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-top: 13px;
+            padding: 9px;
+            background: #edf5ff;
+            border: 1px solid #d9e8ff;
+            border-radius: 4px
+        }
+
+        .selected-plan>span {
+            width: 24px;
+            height: 24px;
+            display: grid;
+            place-items: center;
+            color: #fff;
+            background: var(--blue);
+            border-radius: 50%
+        }
+
+        .selected-plan div {
+            flex: 1;
+            display: grid;
+            gap: 2px
+        }
+
+        .selected-plan small {
+            color: #6682a6;
+            font-size: 7px;
+            font-weight: 800;
+            letter-spacing: .8px
+        }
+
+        .selected-plan b {
+            color: #17395f;
+            font-size: 10px
+        }
+
+        .selected-plan button {
+            color: #61758e;
+            background: none;
+            border: 0;
+            font-size: 17px;
+            cursor: pointer
+        }
+
+        .contact-form {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 13px 12px;
+            padding-top: 17px
+        }
+
+        .field {
+            min-width: 0;
+            display: grid;
+            gap: 6px;
+            color: #34475f;
+            font-size: 9px;
+            font-weight: 700
+        }
+
+        .field label span {
+            color: #8794a5;
+            font-weight: 400
+        }
+
+        .field input,
+        .field select,
+        .field textarea {
+            width: 100%;
+            min-width: 0;
+            padding: 0 10px;
+            color: #18304c;
+            background: #fff;
+            border: 1px solid #d9e1ea;
+            border-radius: 3px;
+            font-size: 11px;
+            font-weight: 400
+        }
+
+        .field input,
+        .field select {
+            height: 40px
+        }
+
+        .field textarea {
+            min-height: 105px;
+            padding: 10px;
+            line-height: 1.6;
+            resize: vertical
+        }
+
+        .field select {
+            appearance: auto
+        }
+
+        .field-wide {
+            grid-column: 1/-1
+        }
+
+        .form-actions {
+            grid-column: 1/-1;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px
+        }
+
+        .form-actions p {
+            max-width: 320px;
+            margin: 0;
+            color: #758397;
+            font-size: 8px;
+            line-height: 1.6
+        }
+
+        .form-actions .button {
+            min-width: 145px;
+            min-height: 42px;
+            font-size: 9px
+        }
+
+        .form-message {
+            grid-column: 1/-1;
+            padding: 11px 12px;
+            border-radius: 4px;
+            font-size: 9px;
+            line-height: 1.6
+        }
+
+        .form-message[hidden] {
+            display: none
+        }
+
+        .form-message.info {
+            color: #344d69;
+            background: #eff6ff;
+            border: 1px solid #d6e6fa
+        }
+
+        .form-message.error {
+            color: #8b3e31;
+            background: #fff0ed;
+            border: 1px solid #f3d0c8
+        }
+
+        .faq-page {
+            max-width: 900px
+        }
+
+        .faq-page .faq-item summary {
+            min-height: 62px
+        }
+
+        .faq-cta {
+            display: flex;
+            align-items: center;
+            gap: 13px;
+            margin-top: 28px;
+            padding: 17px;
+            background: var(--paper);
+            border: 1px solid #e5ebf2;
+            border-radius: 5px
+        }
+
+        .faq-cta>span {
+            color: var(--blue);
+            font-size: 20px
+        }
+
+        .faq-cta>div {
+            flex: 1;
+            display: grid;
+            gap: 4px
+        }
+
+        .faq-cta b {
+            font-size: 10px
+        }
+
+        .faq-cta small {
+            color: var(--muted);
+            font-size: 9px
+        }
+
+        .faq-cta .button {
+            min-height: 38px;
+            font-size: 9px
+        }
+
+        .legal-content {
+            max-width: 900px
+        }
+
+        .legal-meta {
+            display: flex;
+            justify-content: space-between;
+            padding-bottom: 13px;
+            color: #7d8a9b;
+            border-bottom: 1px solid var(--line);
+            font-size: 8px;
+            font-weight: 800;
+            letter-spacing: .7px;
+            text-transform: uppercase
+        }
+
+        .legal-row {
+            display: grid;
+            grid-template-columns: 34px 1fr;
+            gap: 14px;
+            padding: 19px 0;
+            border-bottom: 1px solid var(--line)
+        }
+
+        .legal-row>span {
+            color: var(--blue);
+            font-size: 9px;
+            font-weight: 800
+        }
+
+        .legal-row h2 {
+            margin: 0 0 6px;
+            font-family: var(--display);
+            font-size: 14px
+        }
+
+        .legal-row p {
+            margin: 0;
+            color: #5b6c80;
+            font-size: 10px;
+            line-height: 1.8
+        }
+
+        .not-found {
+            min-height: 390px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: flex-start
+        }
+
+        .not-found h1 {
+            margin: 15px 0 7px;
+            font-family: var(--display);
+            font-size: 42px
+        }
+
+        .not-found p {
+            margin: 0 0 19px;
+            color: var(--muted);
+            font-size: 11px
+        }
+
+        .footer {
+            color: #fff;
+            background: #06111f
+        }
+
+        .footer-main {
+            display: grid;
+            grid-template-columns: 1.4fr .8fr .95fr 1fr;
+            gap: 32px;
+            padding-block: 45px 35px
+        }
+
+        .footer .brand {
+            color: #fff
+        }
+
+        .footer .brand-mark {
+            color: #62cfe7
+        }
+
+        .footer .brand-copy small {
+            color: #82ddec
+        }
+
+        .footer-about>p {
+            margin: 14px 0 9px;
+            color: #cad3df;
+            font-size: 10px;
+            line-height: 1.7
+        }
+
+        .footer-about>small {
+            display: block;
+            max-width: 210px;
+            color: #8798ac;
+            font-size: 8px;
+            line-height: 1.6
+        }
+
+        .footer-label {
+            margin: 3px 0 13px;
+            color: #90a3b8;
+            font-size: 8px;
+            font-weight: 800;
+            letter-spacing: 1.2px;
+            text-transform: uppercase
+        }
+
+        .footer-links {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 9px
+        }
+
+        .footer-links a,
+        .footer-contact p:not(.footer-label) {
+            color: #c1ccda;
+            font-size: 9px
+        }
+
+        .footer-links a:hover {
+            color: var(--cyan)
+        }
+
+        .footer-contact p:not(.footer-label) {
+            margin: 0 0 9px;
+            overflow-wrap: anywhere;
+            line-height: 1.5
+        }
+
+        .footer-contact>a {
+            display: inline-flex;
+            gap: 7px;
+            margin-top: 4px;
+            color: #8adcec;
+            font-size: 9px
+        }
+
+        .footer-bottom {
+            min-height: 46px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 15px;
+            color: #8494a8;
+            border-top: 1px solid rgba(255, 255, 255, .12);
+            font-size: 7px;
+            letter-spacing: .25px
+        }
+
+        .footer-bottom span:last-child {
+            text-align: right
+        }
+
+        @keyframes rise {
+            from {
+                opacity: 0;
+                transform: translateY(12px)
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0)
+            }
+        }
+
+        @media(prefers-reduced-motion:reduce) {
+
+            *,
+            *::before,
+            *::after {
+                scroll-behavior: auto !important;
+                animation-duration: .01ms !important;
+                transition-duration: .01ms !important
+            }
+        }
+
+        @media(max-width:980px) {
+            .hero-inner {
+                grid-template-columns: .9fr 1.1fr;
+                gap: 10px
+            }
+
+            .hero h1 {
+                font-size: 51px
+            }
+
+            .hero-art {
+                transform: scale(.9)
+            }
+
+            .nav {
+                gap: 20px
+            }
+
+            .why-grid {
+                gap: 48px
+            }
+
+            .contact-layout {
+                gap: 32px
+            }
+
+            .footer-main {
+                gap: 21px
+            }
+        }
+
+        @media(max-width:740px) {
+            .shell {
+                width: min(calc(100% - 40px), 560px)
+            }
+
+            .header-inner {
+                width: calc(100% - 40px)
+            }
+
+            .header {
+                height: 68px
+            }
+
+            .menu-button {
+                display: block
+            }
+
+            .nav {
+                position: absolute;
+                top: 67px;
+                right: 0;
+                left: 0;
+                display: none;
+                align-items: stretch;
+                gap: 0;
+                padding: 8px 20px 16px;
+                background: #fff;
+                border-bottom: 1px solid var(--line);
+                box-shadow: 0 14px 24px rgba(7, 20, 38, .09)
+            }
+
+            .nav.open {
+                display: flex;
+                flex-direction: column
+            }
+
+            .nav a {
+                padding: 12px 2px;
+                border-bottom: 1px solid #edf1f5
+            }
+
+            .nav a.active:not(.button):after {
+                display: none
+            }
+
+            .nav .nav-contact {
+                align-self: flex-start;
+                margin-top: 12px;
+                padding-inline: 14px;
+                border: 0
+            }
+
+            .hero {
+                min-height: unset
+            }
+
+            .hero-inner {
+                grid-template-columns: 1fr;
+                gap: 2px;
+                padding-top: 44px;
+                padding-bottom: 10px
+            }
+
+            .hero h1 {
+                font-size: clamp(42px, 9.5vw, 55px)
+            }
+
+            .hero-copy>p {
+                font-size: 12px
+            }
+
+            .hero-disclaimer {
+                font-size: 9px
+            }
+
+            .hero-art {
+                min-height: 340px;
+                margin-inline: -14px;
+                transform: scale(.84)
+            }
+
+            .hero-orbit {
+                width: 350px;
+                height: 350px
+            }
+
+            .hero-orbit.orbit-small {
+                width: 286px;
+                height: 286px
+            }
+
+            .float-one {
+                top: 17px;
+                right: 0
+            }
+
+            .float-two {
+                bottom: 24px;
+                left: 0
+            }
+
+            .hero-rail {
+                font-size: 7px;
+                padding-block: 12px
+            }
+
+            .section {
+                padding-block: 61px
+            }
+
+            .intro-grid {
+                grid-template-columns: 1fr;
+                gap: 19px
+            }
+
+            .section h2 {
+                font-size: 31px
+            }
+
+            .intro-copy p {
+                font-size: 12px
+            }
+
+            .section-head {
+                align-items: flex-start;
+                flex-direction: column;
+                gap: 12px
+            }
+
+            .highlight-grid {
+                grid-template-columns: 1fr;
+                margin-top: 27px
+            }
+
+            .highlight {
+                min-height: unset;
+                padding: 19px 0
+            }
+
+            .highlight+.highlight {
+                padding-left: 0;
+                border-left: 0;
+                border-top: 1px solid #dfe7ef
+            }
+
+            .highlight-number {
+                top: 20px;
+                right: 4px
+            }
+
+            .highlight p {
+                min-height: unset
+            }
+
+            .trust-band {
+                grid-template-columns: 1fr;
+                gap: 22px;
+                padding: 28px 23px
+            }
+
+            .trust-band h2 {
+                font-size: 29px
+            }
+
+            .trust-band .trust-actions {
+                gap: 10px
+            }
+
+            .trust-band:after {
+                right: 0;
+                bottom: -50px;
+                font-size: 210px
+            }
+
+            .why-grid {
+                grid-template-columns: 1fr;
+                gap: 28px
+            }
+
+            .why-grid>div:first-child>p {
+                font-size: 10px
+            }
+
+            .home-faq {
+                grid-template-columns: 1fr;
+                gap: 23px
+            }
+
+            .home-faq h2 {
+                font-size: 26px
+            }
+
+            .contact-banner-inner {
+                min-height: unset;
+                align-items: flex-start;
+                flex-direction: column;
+                padding-block: 35px
+            }
+
+            .contact-banner h2 {
+                font-size: 26px
+            }
+
+            .banner-x {
+                right: 0;
+                bottom: -54px;
+                font-size: 180px
+            }
+
+            .page-intro {
+                min-height: 270px
+            }
+
+            .page-intro-inner {
+                padding-block: 39px
+            }
+
+            .page-intro h1 {
+                font-size: clamp(36px, 8vw, 46px)
+            }
+
+            .page-intro p {
+                font-size: 10px
+            }
+
+            .intro-watermark {
+                right: -25px;
+                font-size: 205px
+            }
+
+            .feature-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 9px
+            }
+
+            .feature-card {
+                min-height: 350px;
+                padding: 13px
+            }
+
+            .feature-card h3 {
+                font-size: 12px
+            }
+
+            .feature-card>p {
+                font-size: 8px
+            }
+
+            .feature-art {
+                height: 70px;
+                margin-inline: -3px
+            }
+
+            .feature-benefit p {
+                font-size: 7px
+            }
+
+            .plan-grid {
+                grid-template-columns: 1fr
+            }
+
+            .plan-card {
+                min-height: 370px;
+                padding: 21px
+            }
+
+            .terms-grid {
+                grid-template-columns: 1fr 1fr
+            }
+
+            .about-lead {
+                grid-template-columns: 130px 1fr;
+                gap: 17px
+            }
+
+            .about-stamp {
+                min-height: 115px;
+                padding: 11px
+            }
+
+            .about-lead>p {
+                font-size: 14px
+            }
+
+            .business-panel {
+                grid-template-columns: 1fr;
+                gap: 19px;
+                margin-top: 28px;
+                padding: 20px
+            }
+
+            .contact-layout {
+                grid-template-columns: 1fr;
+                gap: 23px
+            }
+
+            .contact-card {
+                padding: 20px
+            }
+
+            .faq-cta {
+                flex-wrap: wrap
+            }
+
+            .faq-cta>div {
+                min-width: calc(100% - 50px)
+            }
+
+            .faq-cta .button {
+                margin-left: 33px
+            }
+
+            .footer-main {
+                grid-template-columns: 1fr 1fr;
+                gap: 27px 17px;
+                padding-block: 35px 26px
+            }
+
+            .footer-about {
+                grid-column: 1/-1
+            }
+
+            .footer-bottom {
+                align-items: flex-start;
+                flex-direction: column;
+                justify-content: center;
+                gap: 6px;
+                padding-block: 11px
+            }
+
+            .footer-bottom span:last-child {
+                text-align: left
+            }
+        }
+
+        @media(max-width:430px) {
+            .shell {
+                width: calc(100% - 32px)
+            }
+
+            .header-inner {
+                width: calc(100% - 32px)
+            }
+
+            .brand-mark {
+                width: 32px;
+                height: 36px
+            }
+
+            .brand-copy b {
+                font-size: 14px
+            }
+
+            .hero h1 {
+                font-size: 41px
+            }
+
+            .hero-actions {
+                flex-direction: column
+            }
+
+            .hero-actions .button {
+                width: 100%
+            }
+
+            .hero-art {
+                min-height: 300px;
+                margin-inline: -22px;
+                transform: scale(.75)
+            }
+
+            .hero-rail {
+                gap: 8px
+            }
+
+            .hero-rail span:last-child {
+                text-align: right
+            }
+
+            .feature-grid {
+                grid-template-columns: 1fr
+            }
+
+            .feature-card {
+                min-height: 285px
+            }
+
+            .feature-art {
+                height: 78px
+            }
+
+            .about-lead {
+                grid-template-columns: 1fr
+            }
+
+            .about-stamp {
+                min-height: 100px
+            }
+
+            .business-list {
+                grid-template-columns: 1fr;
+                gap: 12px
+            }
+
+            .contact-form {
+                grid-template-columns: 1fr
+            }
+
+            .field-wide,
+            .form-actions,
+            .form-message {
+                grid-column: auto
+            }
+
+            .form-actions {
+                align-items: stretch;
+                flex-direction: column
+            }
+
+            .form-actions .button {
+                width: 100%
+            }
+
+            .terms-grid {
+                grid-template-columns: 1fr
+            }
+
+            .legal-meta {
+                gap: 9px;
+                font-size: 7px
+            }
+
+            .legal-meta span:last-child {
+                text-align: right
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="top-note"><strong>PRODUCT PREVIEW</strong> &nbsp; VECTORX ANTIVIRUS features and plans are not currently
+        available for purchase.</div>
+    <div id="app"></div>
+
+    <script>
+        /* Business contact details supplied for this website. */
+        const BUSINESS = {
+            brandName: "VECTORX ANTIVIRUS",
+            address: "H. No. 895 Vill. Safedpura, PO. Sadhu Ashram, PS. Harduaganj Koil, Aligarh, Uttar Pradesh 202125",
+            phone: "+91-9989894458",
+            email: "vectorxsupport@netlify.com"
+        };
+
+        /* The prices below were supplied for this concept. No checkout or product is active. */
+        const PLANS = [
+            { name: "Basic", price: "29.99", summary: "A straightforward starting point.", features: ["Basic threat protection", "Real-time scanning", "Email support"] },
+            { name: "Standard", price: "49.99", summary: "A broader set of proposed tools.", features: ["Everything in Basic", "Web protection", "24/7 support"] },
+            { name: "Premium", price: "79.99", summary: "The full proposed plan lineup.", features: ["Everything in Standard", "VPN service", "Priority support"] }
+        ];
+
+        /* An empty value opens the visitor's email app using BUSINESS.email. */
+        const FORM_ENDPOINT = "";
+
+        const FEATURES = [
+            { title: "Basic Threat Protection", group: "Protection", icon: "⬡", description: "A proposed foundation for identifying and responding to common digital threats. No scanning engine or active protection service is available today.", benefit: "Planned to make everyday security easier to understand." },
+            { title: "Real-Time Scanning", group: "Protection", icon: "⌕", description: "Continuous file or system scanning has not been implemented. This website does not scan your device or install software.", benefit: "Planned for a future release; not currently available." },
+            { title: "Web Protection", group: "Privacy", icon: "◎", description: "Website reputation checks and browser protection are not currently provided by VectorX.", benefit: "No browser extension or web-filtering service is available yet." },
+            { title: "VPN Service", group: "Privacy", icon: "⌁", description: "A VPN service, network, and associated privacy controls have not been implemented.", benefit: "Proposed plan scope only; not available for use." },
+            { title: "Email Support", group: "Support", icon: "✉", description: "A support operation and response-time commitment have not yet been established.", benefit: "Support availability is not yet confirmed." },
+            { title: "24/7 Support", group: "Support", icon: "◷", description: "Round-the-clock staffing and response coverage have not been verified or implemented.", benefit: "Not available; no 24/7 response commitment is being made." },
+            { title: "Priority Support", group: "Support", icon: "↗", description: "Priority queues and support service levels are not currently in place.", benefit: "Proposed feature, pending an operational support service." }
+        ];
+
+        const FAQS = [
+            ["What is VectorX Antivirus?", "VECTORX ANTIVIRUS is a proposed computer security product. This website shares product information and accepts enquiries; it does not install or run antivirus software."],
+            ["What devices does VectorX support?", "Supported devices and operating systems have not been confirmed. No compatible product download is currently available."],
+            ["How does real-time scanning work?", "Real-time scanning has not been implemented, so VectorX does not currently scan files or devices."],
+            ["What is web protection?", "Web protection could include checks or filters for web destinations, but no VectorX browser or web service is currently available."],
+            ["What is included in each plan?", "The proposed plan prices and feature lists appear on the pricing page. Plans are not available for purchase and the listed features are not active services."],
+            ["How do I choose a subscription?", "You can send an enquiry about a plan. The form does not create an order or subscription, and no payment is taken here."],
+            ["How can I contact support?", `Email ${BUSINESS.email} or call ${BUSINESS.phone}.`],
+            ["How does the refund policy work?", "No purchases can currently be made here. A 30-day money-back offer and its terms have not been verified, so it is not an active guarantee."],
+            ["How can I cancel?", "This website does not create subscriptions, so there is no active account or recurring payment to cancel."],
+            ["Does my subscription renew automatically?", "No subscription or recurring billing is implemented. Automatic renewal terms and renewal pricing have not been established."]
+        ];
+
+        const PAGE_INFO = {
+            "/": ["VECTORX ANTIVIRUS | Advanced Digital Protection. Simplified.", "Explore VECTORX ANTIVIRUS proposed plans and features in development."],
+            "/features": ["Features | VECTORX ANTIVIRUS", "See proposed VectorX protection and support features. All are marked unavailable until implemented."],
+            "/pricing": ["Plans & Pricing | VECTORX ANTIVIRUS", "Review proposed VectorX annual prices. Plans are enquiry-only and not available for purchase."],
+            "/about": ["About VectorX | VECTORX ANTIVIRUS", "Learn about the VECTORX ANTIVIRUS product purpose and what is still to be confirmed."],
+            "/contact": ["Contact | VECTORX ANTIVIRUS", "Contact VECTORX ANTIVIRUS by email or prepare an enquiry using the contact form."],
+            "/faq": ["Frequently Asked Questions | VECTORX ANTIVIRUS", "Answers about proposed VectorX features, plans, support, subscriptions, and policies."],
+            "/privacy": ["Privacy Policy | VECTORX ANTIVIRUS", "Review the draft VECTORX ANTIVIRUS privacy policy and details that require business confirmation."],
+            "/terms": ["Terms & Conditions | VECTORX ANTIVIRUS", "Read the VECTORX ANTIVIRUS draft website terms. Business and legal details require review."],
+            "/refund": ["Refund Policy | VECTORX ANTIVIRUS", "Refund information for VECTORX ANTIVIRUS. No purchase or active guarantee is currently available."],
+            "/cancellation": ["Subscription & Cancellation | VECTORX ANTIVIRUS", "Subscription and cancellation details. Recurring billing is not implemented."]
+        };
+
+        const LEGAL = {
+            "/privacy": {
+                label: "PRIVACY POLICY", title: "Your information,<br>handled with care.", status: "Draft · confirm data practices before publishing",
+                intro: "This draft describes the intended handling of information on this website. The responsible business must confirm its actual data practices and service providers before publication.",
+                sections: [
+                    ["Who is responsible", `This website is presented under the ${BUSINESS.brandName} brand. For questions about personal information, contact ${BUSINESS.email} or write to ${BUSINESS.address}.`],
+                    ["Information collected", "The contact form asks for your name, email, optional phone number, plan and billing preference, subject, and message. Do not send passwords, payment information, or sensitive personal information in an enquiry."],
+                    ["Why information is used", "Information is intended to be used to respond to your enquiry. The responsible business must confirm its actual purposes, lawful basis, and record-keeping practices."],
+                    ["Cookies and analytics", "This page does not add analytics or advertising tracking code. The hosting provider may create technical logs. Update this notice if analytics, cookies, or third-party tools are added."],
+                    ["Data retention", "A retention period has not been set. The business must decide how long messages are kept and how they are deleted when no longer needed."],
+                    ["Service providers", "If hosted through Netlify or another provider, document the actual host, email service, form handling, and any data transfers before publishing this policy."],
+                    ["Data security", "Choose appropriate safeguards for the systems used to receive and store enquiries. This draft does not claim a certification or particular security standard."],
+                    ["Your choices and rights", "Depending on where you live, you may have rights to access, correct, or delete personal information. The business must publish a real process for handling such requests."],
+                    ["Contact and policy updates", `Privacy questions: ${BUSINESS.email}. The responsible business should add the effective date and update this policy when its practices change.`]
+                ]
+            },
+            "/terms": {
+                label: "TERMS & CONDITIONS", title: "A clear starting point.", status: "Draft · legal review required",
+                intro: "These draft terms require review by the operating business and qualified legal counsel before publication. They are not a substitute for advice on the laws that apply to your business or customers.",
+                sections: [
+                    ["Website use", "Use this website lawfully. Do not disrupt its operation, misuse the enquiry form, or access systems without authorization. The operating business and governing jurisdiction must be identified before launch."],
+                    ["Product availability", "VECTORX ANTIVIRUS is a product concept. No antivirus application, scanning service, VPN, web protection, support service, or software download is currently provided through this website."],
+                    ["Customer responsibilities", "Do not include passwords, payment card information, or sensitive personal information in an enquiry. Provide accurate contact information."],
+                    ["Plans, prices, and payments", "The displayed annual amounts are proposed prices supplied for this concept. They are not an offer for an available product. Checkout, payment processing, subscriptions, and recurring billing are not implemented."],
+                    ["Renewal and cancellation", "Automatic renewal is not implemented. No subscription is created here, so there is no active subscription to cancel. Establish and disclose a genuine cancellation process before selling a subscription."],
+                    ["Refunds", "The requested 30-day money-back offer is not confirmed or active. Set eligibility, exclusions, contact instructions, and processing times before advertising a guarantee."],
+                    ["Intellectual property", "The VECTORX name, logo, page content, and design are presented for this product concept. Verify ownership and permissions before public use."],
+                    ["Disclaimers and liability", "This informational website does not provide active device protection. Warranty, liability, and dispute terms require jurisdiction-specific legal review. Do not remove rights that cannot lawfully be limited."],
+                    ["Business details", `${BUSINESS.brandName}; ${BUSINESS.address}; ${BUSINESS.email}. The governing jurisdiction has not been specified and should be confirmed before publication.`]
+                ]
+            },
+            "/refund": {
+                label: "REFUND POLICY", title: "Refund information,<br>without guesswork.", status: "Requested offer is not active",
+                intro: "No product can currently be purchased through this website, and no payment is accepted. A 30-day money-back guarantee was requested, but the terms have not been confirmed. It is not an active guarantee.",
+                sections: [
+                    ["Eligibility", "There are no eligible purchases through this website because checkout and product delivery are unavailable. The business must approve the offer and define when the 30-day period starts before accepting orders."],
+                    ["How to request a refund", `Refund enquiries may be sent to ${BUSINESS.email}. No purchase is available through this website, and the 30-day offer is not active.`],
+                    ["Processing time", "No refund provider or processing timeline has been established. Add a verified timeline before describing the guarantee to customers."],
+                    ["Exclusions and updates", "No exclusions have been established. Do not imply exclusions, processing times, or outcomes that the business has not approved. Add an effective date before sales begin."]
+                ]
+            },
+            "/cancellation": {
+                label: "SUBSCRIPTION & CANCELLATION", title: "Subscription terms<br>are not active.", status: "No recurring billing implemented",
+                intro: "This website does not create subscriptions, accept payments, or renew plans automatically. Subscription and cancellation operations must be implemented and their terms verified before a plan is offered.",
+                sections: [
+                    ["Subscription duration", "The prices displayed are proposed annual prices. No subscription can currently be purchased and no account access is created."],
+                    ["Renewal and pricing", "Automatic renewal is not implemented. Renewal dates, prices, notices, and consent have not been set. Disclose all terms at checkout if recurring billing is introduced."],
+                    ["How to cancel", `There is no active VectorX subscription to cancel through this website. For general enquiries, contact ${BUSINESS.email}.`],
+                    ["Effective date and access", "No subscription or product access is provisioned. Define the cancellation effective date and post-cancellation access rules with the actual product and billing provider before accepting subscriptions."]
+                ]
+            }
+        };
+
+        const NAV = [["Features", "/features"], ["Pricing", "/pricing"], ["About", "/about"], ["FAQ", "/faq"]];
+        const LEGAL_LINKS = [["Privacy Policy", "/privacy"], ["Terms & Conditions", "/terms"], ["Refund Policy", "/refund"], ["Subscription & Cancellation", "/cancellation"]];
+        const app = document.getElementById("app");
+
+        function logo() {
+            return `<a class="brand" href="#/" aria-label="VECTORX ANTIVIRUS home"><svg class="brand-mark" viewBox="0 0 42 46" aria-hidden="true"><path d="M21 2.7 38 9v12.7c0 10.1-7.3 17.2-17 21.3C11.3 38.9 4 31.8 4 21.7V9l17-6.3Z" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="m14 14 14 17M28 14 14 31" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="3.4"/><path d="M21 2.7v8M4 9l8 3" fill="none" stroke="#21C8E8" stroke-linecap="round" stroke-width="2.2"/></svg><span class="brand-copy"><b>VECTORX</b><small>ANTIVIRUS</small></span></a>`;
+        }
+        function eyebrow(text, light = false) { return `<div class="eyebrow${light ? " light" : ""}">${text}</div>`; }
+        function header(path) {
+            const links = NAV.map(([label, url]) => `<a class="${path === url ? "active" : ""}" href="#${url}">${label}</a>`).join("");
+            return `<header class="header"><div class="header-inner">${logo()}<button class="menu-button" id="menu-button" aria-label="Open navigation" aria-expanded="false">☰</button><nav class="nav" id="main-nav" aria-label="Main navigation">${links}<a class="button nav-contact" href="#/contact">Contact us&nbsp; ↗</a></nav></div></header>`;
+        }
+        function footer() {
+            const makeLinks = items => items.map(([label, url]) => `<a href="#${url}">${label}</a>`).join("");
+            return `<footer class="footer"><div class="footer-main shell"><div class="footer-about">${logo()}<p>Advanced Digital Protection.<br>Simplified.</p><small>Product concept. Security services are not currently available.</small></div><div class="footer-links"><p class="footer-label">Explore</p>${makeLinks([["Home", "/"], ...NAV, ["Contact us", "/contact"]])}</div><div class="footer-links"><p class="footer-label">Policies</p>${makeLinks(LEGAL_LINKS)}</div><div class="footer-contact"><p class="footer-label">Business information</p><p>${BUSINESS.brandName}</p><p><a href="mailto:${BUSINESS.email}">${BUSINESS.email}</a></p><p><a href="tel:${BUSINESS.phone.replace(/[^+\d]/g, "")}">${BUSINESS.phone}</a></p><a href="#/contact">Send an enquiry&nbsp; →</a></div></div><div class="footer-bottom shell"><span>© ${new Date().getFullYear()} VECTORX ANTIVIRUS</span><span>Product capabilities and commercial terms are subject to confirmation.</span></div></footer>`;
+        }
+        function pageIntro(label, title, body) { return `<section class="page-intro"><div class="page-intro-inner shell">${eyebrow(label)}<h1>${title}</h1><p>${body}</p></div><span class="intro-watermark">X</span></section>`; }
+        function arrowLink(url, label) { return `<a class="text-link" href="#${url}">${label}&nbsp; →</a>`; }
+        function banner() { return `<section class="contact-banner"><div class="contact-banner-inner shell"><div>${eyebrow("YOUR NEXT STEP", true)}<h2>Curious about VectorX?</h2><p>Start a conversation. An enquiry is not a purchase or subscription.</p></div><a class="button button-cyan" href="#/contact">Talk to us&nbsp; →</a><span class="banner-x">X</span></div></section>`; }
+
+        function dashboard() {
+            return `<div class="hero-art" role="img" aria-label="Illustration of the VECTORX ANTIVIRUS product concept dashboard"><div class="hero-orbit"></div><div class="hero-orbit orbit-small"></div><div class="device"><div class="device-top"><div class="device-brand"><span>X</span> VECTORX ANTIVIRUS</div><div class="window-dots"><i></i><i></i><i></i></div></div><div class="device-body"><div class="device-rail"><span>⬡</span><span>⌕</span><span>◇</span><span>?</span></div><div class="device-main"><div class="device-title"><div><span>PRODUCT PREVIEW</span><b>Security overview</b></div><span class="concept-label">● CONCEPT</span></div><div class="status-panel"><span class="shield-emblem">⬡</span><span class="status-copy"><b>Designed for clarity</b><small>Illustrative interface only</small></span><span>↗</span></div><div class="device-metrics"><div class="metric"><small>PROTECTION</small><b>In development</b><div class="metric-track"><i></i></div></div><div class="metric"><small>LAST SCAN</small><b>Not available</b><span class="metric-muted">No scanning service</span></div></div><div class="device-foot"><span>Product capabilities will be published when available.</span><span>→</span></div></div></div></div><div class="float-card float-one"><span>✓</span><span><b>Clear by design</b><small>No unsupported claims</small></span></div><div class="float-card float-two"><span>⬡</span><span><b>VECTORX ANTIVIRUS</b><small>Concept dashboard</small></span></div><div class="art-caption">Concept artwork · not working antivirus software</div></div>`;
+        }
+        function faqItem(item) { return `<details class="faq-item"><summary>${item[0]}</summary><p>${item[1]}</p></details>`; }
+        function homePage() {
+            const highlights = [["⬡", "Protection, made clearer", "A proposed foundation for everyday digital security, currently in development."], ["◎", "A considered approach", "Product capabilities will be described plainly and only when available."], ["✉", "A direct conversation", "Ask about the product roadmap or proposed plans through the contact form."]];
+            return `<section class="hero"><div class="hero-inner shell"><div class="hero-copy">${eyebrow("VECTORX ANTIVIRUS · PRODUCT PREVIEW", true)}<h1>Your Digital World.<br><span>Better Protected.</span></h1><p>Discover VectorX, a straightforward approach to everyday computer security. Explore our protection features and find a plan that fits your needs.</p><div class="hero-actions"><a class="button button-cyan" href="#/pricing">Explore plans&nbsp; →</a><a class="button button-glass" href="#/features">Discover features&nbsp; ↘</a></div><div class="hero-disclaimer"><span class="amber-dot"></span> Product preview. No active security features are available.</div></div>${dashboard()}</div><div class="hero-rail shell"><span>ADVANCED DIGITAL PROTECTION. SIMPLIFIED.</span><span>01 — A MORE THOUGHTFUL START</span></div></section>
+			<section class="section intro-grid shell"><div>${eyebrow("THE VECTORX APPROACH")}<h2>Security should feel<br>clear, not complicated.</h2></div><div class="intro-copy"><p>VECTORX ANTIVIRUS is being developed around one simple idea: digital protection should be easier to understand. This website shares the product direction and proposed plans while software and services are still in development.</p>${arrowLink("/about", "More about VectorX")}</div></section>
+			<section class="section soft"><div class="shell"><div class="section-head"><div>${eyebrow("WHAT WE'RE WORKING TOWARD")}<h2>A more considered<br>kind of protection.</h2></div><p>These are areas of focus, not active product features. We’ll update each capability when it is implemented and ready to use.</p></div><div class="highlight-grid">${highlights.map((item, index) => `<article class="highlight"><span class="highlight-number">0${index + 1}</span><span class="highlight-symbol">${item[0]}</span><h3>${item[1]}</h3><p>${item[2]}</p>${arrowLink("/features", "Explore the roadmap")}</article>`).join("")}</div></div></section>
+			<section class="section shell"><div class="trust-band"><div>${eyebrow("PROPOSED PLANS", true)}<h2>Choose a plan<br>to ask about.</h2><p>Annual prices shown as provided. Features are not available and plans cannot currently be purchased.</p></div><div class="trust-actions"><small>PROPOSED YEARLY PRICING FROM</small><b>$29.99 <small>/ year</small></b><a class="button button-cyan" href="#/pricing">View proposed plans&nbsp; →</a><span>Enquiries only · No payment taken</span></div></div></section>
+            <section class="section dark-section"><div class="shell why-grid"><div>${eyebrow("WHY VECTORX", true)}<h2>Trust starts with<br>straight answers.</h2><p>We’re sharing what is known, what is planned, and what still needs to be built. No simulated scans, invented certifications, or unsupported protection claims.</p>${arrowLink("/faq", "Read the FAQs")}</div><div class="why-list"><div class="why-row"><span>01</span><p><b>Clear about what exists</b><small>Proposed features are labelled unavailable until implemented.</small></p><span class="tick">✓</span></div><div class="why-row"><span>02</span><p><b>Plans without pressure</b><small>Plan enquiries go to a contact form. No online checkout is implied.</small></p><span class="tick">✓</span></div><div class="why-row"><span>03</span><p><b>Business details</b><small>Contact us by email or phone using the details provided on this site.</small></p><span class="tick">✓</span></div></div></div></section>
+			<section class="section shell home-faq"><div>${eyebrow("GOOD QUESTIONS")}<h2>Before you get started.</h2>${arrowLink("/faq", "All frequently asked questions")}</div><div class="faq-list">${FAQS.slice(0, 3).map(faqItem).join("")}</div></section>${banner()}`;
+        }
+
+        function featureArt(index) {
+            const art = [
+                '<svg viewBox="0 0 240 82" aria-hidden="true"><path class="art-grid" d="M0 20h240M0 41h240M0 62h240M40 0v82M80 0v82M120 0v82M160 0v82M200 0v82"/><circle class="art-ring" cx="121" cy="41" r="29"/><path class="art-shield" d="m121 17 18 7v14c0 12-8 20-18 25-10-5-18-13-18-25V24l18-7Z"/><path class="art-x" d="m113 31 16 17m0-17-16 17"/><circle class="art-node" cx="81" cy="24" r="3"/><circle class="art-node" cx="163" cy="57" r="3"/></svg>',
+                '<svg viewBox="0 0 240 82" aria-hidden="true"><path class="art-grid" d="M0 20h240M0 41h240M0 62h240M40 0v82M80 0v82M120 0v82M160 0v82M200 0v82"/><circle class="art-ring" cx="120" cy="41" r="27"/><path class="art-scan" d="M120 14a27 27 0 0 1 27 27"/><path class="art-beam" d="M120 41 143 26"/><path class="art-line" d="M47 29h32m-32 10h22m87-7h25m-25 9h43"/><circle class="art-node" cx="120" cy="41" r="4"/><text x="17" y="72" class="art-caption">CONCEPT ART · NOT ACTIVE</text></svg>',
+                '<svg viewBox="0 0 240 82" aria-hidden="true"><rect class="art-window" x="63" y="12" width="114" height="58" rx="5"/><path class="art-line" d="M63 25h114"/><circle class="art-node" cx="73" cy="19" r="2"/><circle class="art-node" cx="81" cy="19" r="2"/><circle class="art-node" cx="89" cy="19" r="2"/><rect class="art-chip" x="74" y="34" width="43" height="27" rx="3"/><circle class="art-ring" cx="95" cy="47" r="8"/><path class="art-shield" d="m95 40 6 2v5c0 4-3 6-6 8-3-2-6-4-6-8v-5l6-2Z"/><path class="art-line" d="M126 37h39m-39 8h29m-29 8h35"/></svg>',
+                '<svg viewBox="0 0 240 82" aria-hidden="true"><path class="art-connection" d="M66 41h46m18 0h44M75 41c0-15 17-22 34-22m-34 22c0 15 17 22 34 22m47-44c0 12-10 22-24 22m24 0c0 12-10 22-24 22"/><circle class="art-node-fill" cx="62" cy="41" r="10"/><circle class="art-node-fill" cx="120" cy="19" r="8"/><circle class="art-node-fill" cx="120" cy="63" r="8"/><circle class="art-node-fill" cx="178" cy="19" r="8"/><circle class="art-node-fill" cx="178" cy="63" r="8"/><circle class="art-node" cx="62" cy="41" r="3"/><path class="art-x" d="m58 37 8 8m0-8-8 8"/></svg>',
+                '<svg viewBox="0 0 240 82" aria-hidden="true"><rect class="art-window" x="73" y="16" width="94" height="52" rx="5"/><path class="art-line" d="m76 22 44 29 44-29m-87 41 29-22m57 22-29-22"/><circle class="art-ring" cx="166" cy="25" r="13"/><path class="art-chat" d="M160 22h12m-12 5h8"/><circle class="art-node" cx="68" cy="55" r="3"/><circle class="art-node" cx="178" cy="58" r="3"/></svg>',
+                '<svg viewBox="0 0 240 82" aria-hidden="true"><circle class="art-ring" cx="120" cy="41" r="28"/><circle class="art-ring-light" cx="120" cy="41" r="19"/><path class="art-clock" d="M120 28v14l11 7"/><path class="art-scan" d="M120 13a28 28 0 0 1 28 28"/><circle class="art-node" cx="120" cy="13" r="3"/><text x="17" y="72" class="art-caption">COVERAGE NOT CONFIRMED</text></svg>',
+                '<svg viewBox="0 0 240 82" aria-hidden="true"><path class="art-ticket" d="M77 19h86v12c-8 0-8 17 0 17v12H77V48c8 0 8-17 0-17V19Z"/><path class="art-line art-dashed" d="M117 25v30"/><path class="art-star" d="m98 31 3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1 3-6Z"/><path class="art-line" d="M131 33h19m-19 8h13m-13 8h18"/><circle class="art-node" cx="65" cy="41" r="3"/><circle class="art-node" cx="175" cy="41" r="3"/></svg>'
+            ];
+            return `<div class="feature-art feature-art-${index + 1}">${art[index]}</div>`;
+        }
+        function featuresPage() {
+            const cards = FEATURES.map((feature, index) => `<article class="feature-card"><div class="feature-card-head"><span class="feature-icon">${feature.icon}</span><span class="feature-group">${feature.group}</span></div><h3>${feature.title}</h3><p>${feature.description}</p>${featureArt(index)}<div class="feature-benefit"><span>INTENDED BENEFIT</span><p>${feature.benefit}</p></div><div class="feature-status"><span class="amber-dot"></span> Planned · Not available <span style="margin-left:auto">0${index + 1}</span></div></article>`).join("");
+            return `${pageIntro("FEATURES", "A roadmap, not<br>a list of promises.", "Every capability below is proposed and currently unavailable. We’ll update this page when real product functionality and support services are implemented.")}<section class="section shell"><div class="feature-grid">${cards}</div></section>${banner()}`;
+        }
+        function pricingPage() {
+            const cards = PLANS.map((plan, index) => `<article class="plan-card${index === 1 ? " featured" : ""}">${index === 1 ? '<span class="plan-label">PROPOSED PLAN</span>' : ""}<span class="plan-number">0${index + 1} / ANNUAL</span><h2>${plan.name}</h2><p class="plan-summary">${plan.summary}</p><div class="plan-price"><span class="dollar">$</span>${plan.price}<small>/ year</small></div><p class="plan-state"><span class="amber-dot"></span> Enquiry only · Not purchasable</p><div class="plan-divider"></div><span class="plan-scope">PROPOSED PLAN SCOPE</span><ul class="plan-features">${plan.features.map(feature => `<li><span class="check">✓</span>${feature}<small>Planned</small></li>`).join("")}</ul><a class="button ${index === 1 ? "" : "button-outline"} plan-button" href="#/contact?plan=${plan.name}" data-plan="${plan.name}">Enquire about ${plan.name}&nbsp; →</a></article>`).join("");
+            return `${pageIntro("PLANS & PRICING", "The proposed plans.<br>Clearly laid out.", "Annual prices shown as supplied. These are proposed plan prices, not active offers: product features, purchasing, billing, and subscriptions are not available yet.")}<section class="section shell"><div class="plan-grid">${cards}</div><div class="terms-panel"><h3>Before you enquire</h3><p>Important commercial details are not yet confirmed.</p><div class="terms-grid"><div><span>Billing frequency</span><b>Yearly prices shown; no billing is active</b></div><div><span>Renewal</span><b>Automatic renewal is not implemented</b></div><div><span>Cancellation</span><b>No subscriptions currently exist</b></div><div><span>Refund offer</span><b>30-day guarantee not yet confirmed</b></div></div><p class="guarantee-note"><b>30-Day Money-Back Guarantee:</b> This requested offer is not an active guarantee. Eligibility, exclusions, and processing terms must be confirmed before a purchase is offered. No payment is taken on this website.</p></div></section>${banner()}`;
+        }
+        function aboutPage() {
+            const sections = [["Who We Are", "VECTORX ANTIVIRUS is a product concept in development. Team, operating history, and product availability details have not been verified, so we make no claims about them."], ["Our Mission", "Our stated product purpose is to make digital protection simpler to understand. The software and services needed to deliver that purpose are not yet available."], ["Our Approach", "We aim to communicate capabilities and limitations plainly. Planned features are labelled as such, and this website does not simulate scans, alerts, or protection."], ["Product Development", "Product availability, supported platforms, release dates, and technical details have not been confirmed. Verified information can be added here when ready."]];
+            const business = Object.entries(BUSINESS).map(([key, value]) => `<div><small>${key === "brandName" ? "Brand name" : key.replace(/[A-Z]/g, letter => " " + letter).trim()}</small><b>${value}</b></div>`).join("");
+            return `${pageIntro("ABOUT VECTORX", "Technology that makes<br>digital protection simpler.", "VECTORX ANTIVIRUS is being shaped around a clear product purpose. Here is what can be said today and what still needs to be established.")}<section class="section shell"><div class="about-lead"><div class="about-stamp">${logo()}<span>PRODUCT CONCEPT</span></div><p>Trust is built through real capabilities, clear expectations, and accountable business details. We are not presenting a team story or product history that has not been verified.</p></div>${sections.map((item, index) => `<article class="about-row"><span>0${index + 1}</span><div><h2>${item[0]}</h2><p>${item[1]}</p></div><span>↘</span></article>`).join("")}<div class="business-panel"><div>${eyebrow("BUSINESS INFORMATION")}<h2>Contact VectorX<br>Antivirus.</h2></div><div class="business-list">${business}</div></div></section>${banner()}`;
+        }
+        function getPlan() {
+            const query = location.hash.split("?")[1] || "";
+            const chosen = new URLSearchParams(query).get("plan");
+            if (["Basic", "Standard", "Premium"].includes(chosen)) return chosen;
+            try { const saved = localStorage.getItem("vectorxSelectedPlan"); return ["Basic", "Standard", "Premium"].includes(saved) ? saved : "General Enquiry"; }
+            catch { return "General Enquiry"; }
+        }
+        function contactPage() {
+            const chosen = getPlan();
+            const selectedNote = chosen === "General Enquiry" ? "" : `<div class="selected-plan"><span>✓</span><div><small>PLAN SELECTED</small><b>${chosen} Plan</b></div><button id="clear-plan" type="button" aria-label="Clear selected plan">×</button></div>`;
+            const options = ["Basic", "Standard", "Premium", "General Enquiry"].map(plan => `<option${plan === chosen ? " selected" : ""}>${plan}</option>`).join("");
+            return `${pageIntro("CONTACT VECTORX", "Let’s talk<br>protection.", "Have questions about VectorX? Prepare an enquiry below. Your email app must send it; this page does not silently store or send messages.")}<section class="section shell contact-layout"><aside class="contact-card"><span class="contact-icon">✉</span><h2>A real conversation<br>starts here.</h2><p>Plan selections are enquiries only. They do not create an order or subscription.</p><div class="contact-rule"></div><div class="contact-detail"><span>BUSINESS EMAIL</span><b><a href="mailto:${BUSINESS.email}">${BUSINESS.email}</a></b></div><div class="contact-detail"><span>PHONE</span><b><a href="tel:${BUSINESS.phone.replace(/[^+\d]/g, "")}">${BUSINESS.phone}</a></b></div><div class="contact-detail"><span>BUSINESS ADDRESS</span><b>${BUSINESS.address}</b></div><div class="contact-detail"><span>SUPPORT HOURS</span><b>${BUSINESS.supportHours}</b></div><p class="contact-card-note">The form opens an email addressed to ${BUSINESS.email}; review it and press Send in your email app. See the <a href="#/privacy">Privacy Policy</a>.</p></aside><div class="contact-form-wrap"><div class="form-head"><span>VECTORX ENQUIRY</span><strong>Tell us how we can help.</strong><small>Fields marked <i class="required">*</i> are required.</small></div>${selectedNote}<form id="contact-form" class="contact-form"><div class="field"><label for="fullName">Full name <i class="required">*</i></label><input id="fullName" name="fullName" autocomplete="name" required maxlength="120"></div><div class="field"><label for="email">Email address <i class="required">*</i></label><input id="email" name="email" type="email" autocomplete="email" required maxlength="254"></div><div class="field"><label for="phone">Phone number <span>(optional)</span></label><input id="phone" name="phone" type="tel" autocomplete="tel" maxlength="40"></div><div class="field"><label for="plan">Select your plan <i class="required">*</i></label><select id="plan" name="plan" required>${options}</select></div><div class="field"><label for="billing">Billing preference <i class="required">*</i></label><select id="billing" name="billing" required><option>Yearly</option><option>Monthly</option><option selected>Not Sure</option></select></div><div class="field"><label for="subject">Subject <i class="required">*</i></label><input id="subject" name="subject" required maxlength="160"></div><div class="field field-wide"><label for="message">Message <i class="required">*</i></label><textarea id="message" name="message" required maxlength="4000" rows="5"></textarea></div><div class="form-actions"><p>This opens your email app with the enquiry. Review it and press Send there. No purchase or subscription is created.</p><button class="button" id="submit-button" type="submit">Prepare email&nbsp; →</button></div><div id="form-message" class="form-message" role="status" aria-live="polite" hidden></div></form></div></section>`;
+        }
+        function faqPage() {
+            return `${pageIntro("FREQUENTLY ASKED QUESTIONS", "Good questions.<br>Clear answers.", "Learn what VECTORX ANTIVIRUS is, what is being planned, and what is not currently available.")}<section class="section shell faq-page"><div class="faq-list">${FAQS.map(faqItem).join("")}</div><div class="faq-cta"><span>?</span><div><b>Still have a question?</b><small>Send an enquiry and tell us what you need to know.</small></div><a class="button button-outline" href="#/contact">Contact us&nbsp; →</a></div></section>`;
+        }
+        function legalPage(path) {
+            const page = LEGAL[path];
+            return `${pageIntro(page.label, page.title, page.intro)}<section class="section shell legal-content"><div class="legal-meta"><span>${page.status}</span><span>VECTORX ANTIVIRUS</span></div>${page.sections.map((item, index) => `<article class="legal-row"><span>0${index + 1}</span><div><h2>${item[0]}</h2><p>${item[1]}</p></div></article>`).join("")}</section>`;
+        }
+        const pages = { "/": homePage, "/features": featuresPage, "/pricing": pricingPage, "/about": aboutPage, "/contact": contactPage, "/faq": faqPage, "/privacy": () => legalPage("/privacy"), "/terms": () => legalPage("/terms"), "/refund": () => legalPage("/refund"), "/cancellation": () => legalPage("/cancellation") };
+        function currentPath() { const path = location.hash.replace(/^#/, "").split("?")[0]; return path || "/"; }
+        function render() {
+            const path = currentPath();
+            const page = pages[path] || (() => `<section class="not-found shell">${eyebrow("404 · PAGE NOT FOUND")}<h1>That page isn’t here.</h1><p>The link may have changed, or the page may not exist.</p><a class="button" href="#/">Back to home&nbsp; →</a></section>`);
+            const meta = PAGE_INFO[path] || ["Page not found | VECTORX ANTIVIRUS", "The requested page could not be found."];
+            document.title = meta[0];
+            document.querySelector('meta[name="description"]').content = meta[1];
+            app.innerHTML = `${header(path)}<main>${page()}</main>${footer()}`;
+            if (path === "/contact") {
+                document.querySelectorAll(".contact-detail").forEach(detail => {
+                    if (detail.querySelector("span")?.textContent.trim() === "SUPPORT HOURS") detail.remove();
+                });
+            }
+            document.getElementById("menu-button").addEventListener("click", toggleMenu);
+            const form = document.getElementById("contact-form");
+            if (form) form.addEventListener("submit", sendEnquiry);
+            const clearButton = document.getElementById("clear-plan");
+            if (clearButton) clearButton.addEventListener("click", () => { try { localStorage.removeItem("vectorxSelectedPlan"); } catch { } location.hash = "/contact"; });
+            window.scrollTo(0, 0);
+        }
+        function toggleMenu(event) {
+            const button = event.currentTarget;
+            const menu = document.getElementById("main-nav");
+            const open = menu.classList.toggle("open");
+            button.textContent = open ? "×" : "☰";
+            button.setAttribute("aria-label", open ? "Close navigation" : "Open navigation");
+            button.setAttribute("aria-expanded", String(open));
+        }
+        async function sendEnquiry(event) {
+            event.preventDefault();
+            const form = event.currentTarget;
+            if (!form.reportValidity()) return;
+            const data = Object.fromEntries(new FormData(form).entries());
+            const message = document.getElementById("form-message");
+            const button = document.getElementById("submit-button");
+            button.disabled = true;
+            button.textContent = "Preparing…";
+            message.hidden = true;
+            try {
+                if (FORM_ENDPOINT.trim()) {
+                    const response = await fetch(FORM_ENDPOINT, { method: "POST", headers: { "Content-Type": "application/json", "Accept": "application/json" }, body: JSON.stringify(data) });
+                    if (!response.ok) throw new Error("The form service did not accept the enquiry. Please try again later.");
+                    message.className = "form-message info";
+                    message.textContent = "The form service accepted your enquiry. This is not a purchase or subscription confirmation.";
+                    form.reset();
+                } else {
+                    const subject = encodeURIComponent("VECTORX ANTIVIRUS enquiry: " + data.subject);
+                    const body = encodeURIComponent(["New VECTORX ANTIVIRUS website enquiry", "", "Name: " + data.fullName, "Email: " + data.email, "Phone: " + (data.phone || "Not provided"), "Plan: " + data.plan, "Billing preference: " + data.billing, "", "Message:", data.message].join("\n"));
+                    window.location.href = "mailto:" + encodeURIComponent(BUSINESS.email) + "?subject=" + subject + "&body=" + body;
+                    message.className = "form-message info";
+                    message.textContent = "Your email app should open with the enquiry addressed to " + BUSINESS.email + ". Review it and press Send in that app.";
+                }
+            } catch (error) {
+                message.className = "form-message error";
+                message.textContent = error.message || "We could not prepare the enquiry. Please try again.";
+            } finally {
+                message.hidden = false;
+                button.disabled = false;
+                button.textContent = "Prepare email →";
+            }
+        }
+        app.addEventListener("click", event => {
+            const planLink = event.target.closest("[data-plan]");
+            if (planLink) { try { localStorage.setItem("vectorxSelectedPlan", planLink.dataset.plan); } catch { } }
+            if (event.target.closest("#main-nav a")) document.getElementById("main-nav")?.classList.remove("open");
+        });
+        window.addEventListener("hashchange", render);
+        render();
+    </script>
+</body>
+
+</html>
